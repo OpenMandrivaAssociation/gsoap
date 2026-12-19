@@ -3,10 +3,10 @@
 Summary:	Development tookit for SOAP/XML Web services in C/C++
 Name:		gsoap
 Version:	2.8.144
-Release:	1
+Release:	2
 Group:		Development/Other
 License:	gSOAP Public License
-Url:		https://www.cs.fsu.edu/~engelen/soap.html
+Url:		https://www.genivia.com/dev.html
 Source0:	https://downloads.sourceforge.net/project/gsoap2/gsoap_%{version}.zip
 Source100:	%{name}.rpmlintrc
 
